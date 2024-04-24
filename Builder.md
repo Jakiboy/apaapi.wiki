@@ -178,7 +178,9 @@ The `searchVariation()` method retrieve variations using a variety of keywords.
 
 * Accept: `String` Keyword, ASIN, ISBN, EAN, URL
 * Include: `Filter`, `Order`, `Count`, `Page`
-* Note: *This methode is expensive*
+
+> [!Note]  
+> *This methode is expensive*
 
 ```php
 
@@ -196,7 +198,9 @@ The `getBestseller()` method retrieve bestseller by specific IDs.
 
 * Accept: `String` NodeId, URL (node)
 * Include: `Filter`, `Order`, `Count`, `Page`
-* Note: *This methode is expensive & unstable*
+
+> [!Note]  
+> *This methode is expensive & unstable*.
 
 ```php
 
@@ -212,7 +216,9 @@ The `searchBestseller()` method retrieve bestseller using a variety of keywords.
 
 * Accept: `String` Keyword, ASIN, ISBN, EAN, URL
 * Include: `Filter`, `Order`, `Count`, `Page`
-* Note: *This methode is expensive & unstable*
+
+> [!Note]  
+> *This methode is expensive & unstable*.
 
 ```php
 
@@ -228,7 +234,9 @@ The `getNewest()` method is designed to get the newest products.
 
 * Accept: `String` Keyword, ASIN, ISBN, EAN, URL
 * Include: `Filter`, `Order`, `Count`, `Page`
-* Note: *This methode is unstable*
+
+> [!Note]  
+> *This methode is unstable*.
 
 ```php
 
@@ -290,7 +298,9 @@ The `searchNode()` method allows you to search for a node using a variety of key
 
 * Accept: `String` NodeId, Keyword, ASIN, URL
 * Include: `Filter`
-* Note: *This methode is expensive*
+
+> [!Note]  
+> *This methode is expensive*.
 
 ```php
 
@@ -366,7 +376,9 @@ The `getCart()` method allows you to generate an "Add to Cart" URL using specifi
 You can specify the quantity for each individual ID.
 
 * Accept: `String|Array` ASIN, ISBN, URL
-* Note: No authentication is required for this operation.
+
+> [!Note]  
+> *No authentication is required for this operation*.
 
 ```php
 
@@ -386,7 +398,9 @@ This section covers operations related to product ratings (**Legacy**).
 The `getRating()` method allows you to get the average rating and count for a product using specific IDs.
 
 * Accept: `String` ASIN, ISBN, URL
-* Note: No authentication is required for this operation.
+
+> [!Note]  
+> *No authentication is required for this operation*.
 
 ```php
 
@@ -413,29 +427,29 @@ The **get** operations only accept extra parameters.
 
 #### Search parameters
 
-* `sort`: Sort order [ featured | newest | relevance | reviews | highest | lowest ]. (string)
-* `condition`: Condition [ any | new | used | refurbished | collectible ]. (string)
-* `delivery`: Delivery type [ global | free | fulfilled | prime ]. (string)
-* `category`: Category [ see provider categories ]. (string)
-* `min`: Minimum price. (float|integer|string)
-* `max`: Maximum price. (float|integer|string)
-* `available`: Availability. (boolean)
-* `saving`: Minimum saving percentage. (integer|string)
-* `brand`: Brand. (string)
-* `title`: Title. (string)
-* `rank`: Include rank in results. (boolean)
-* `reviews`: Minimum number of reviews. (integer|string)
-* `node`: Node Id. (string)
+* `sort`: Sort order [ featured | newest | relevance | reviews | highest | lowest ]. (*string*)
+* `condition`: Condition [ any | new | used | refurbished | collectible ]. (*string*)
+* `delivery`: Delivery type [ global | free | fulfilled | prime ]. (*string*)
+* `category`: Category [ See provider categories ]. (*string*)
+* `min`: Minimum price. (*float|integer|string*)
+* `max`: Maximum price. (*float|integer|string*)
+* `available`: Availability. (*boolean*)
+* `saving`: Minimum saving percentage. (*integer|string*)
+* `brand`: Brand. (*string*)
+* `title`: Title. (*string*)
+* `rank`: Include rank in results. (*boolean*)
+* `reviews`: Minimum number of reviews. (*integer|string*)
+* `node`: Node Id. (*string*)
 
 #### Extra parameters
 
-* `lang`: Language [ see provider languages ]. (string)
-* `currency`: Currency [ see provider currencies ]. (string)
-* `merchant`: Merchant name. (string)
-* `marketplace`: Marketplace URL. (string)
-* `actor`: Actor name. (string)
-* `artist`: Artist name. (string)
-* `author`: Author name. (string)
+* `lang`: Language [ See provider languages ]. (*string*)
+* `currency`: Currency [ See provider currencies ]. (*string*)
+* `merchant`: Merchant name. (*string*)
+* `marketplace`: Marketplace URL. (*string*)
+* `actor`: Actor name. (*string*)
+* `artist`: Artist name. (*string*)
+* `author`: Author name. (*string*)
 
 ### ⚡ Geotargeting:
 
@@ -566,11 +580,11 @@ $data = $builder->noCache()->getOne('B09LPB9SQH');
 
 You can customize caching settings before executing operations.
 
-[Refer to cache documentation for more details](/Cache/).
+[Refer to cache documentation for more details](/Jakiboy/apaapi/wiki/Cache).
 
 ### 💡 Note:
 
-* **Keyword** : Certain keywords, such as ASIN, may vary from one marketplace to another, which could potentially lead to a 404 error.
+* **Keyword** : Some keywords, such as ASIN, may vary from a marketplace to another, which could potentially lead to a 404 error.
 * **Filter** : Performing product search with a keyword without using any filters may yield undesired results.
 * **Expensive** : The operation may consume more resources or take longer to execute.
-* **Unstable** : The operation may yield unstable results.
+* **Unstable** : The operation may yield unstable results, it requires improvement.
