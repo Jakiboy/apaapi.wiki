@@ -517,18 +517,7 @@ Remember to replace 'affiliate-tag-us' etc. with your actual Amazon affiliate ta
 
 You can customize the behavior of the Geotargeting using the following methods before calling the `redirect()` method.
 
-```php
-
-// Redirect 404 page to search page
-Geotargeting::redirectNotFound();
-
-// Set custom visitor key (Caching)
-Geotargeting::setVisitorKey('visitor-id');
-
-// Exclude IPs from geotargeting
-Geotargeting::setException(['127.0.0.1']);
-
-```
+[Refer to cache documentation for more details](/Geotargeting/).
 
 ### ⚡ Error handling:
 
@@ -558,6 +547,26 @@ if ( $builder->hasError() ) {
 }
 
 ```
+
+### ⚡ Caching:
+
+In the `Builder` class, caching is enabled by default. This feature is designed to minimize the number of direct requests made by your application, which in turn enhances its performance and speed.
+
+#### Disabling cache
+
+In some cases, you might want to bypass the cache and get fresh data. This can be achieved using the `noCache()` method.
+
+```php
+
+$data = $builder->noCache()->getOne('B09LPB9SQH');
+
+```
+
+#### Advanced usage
+
+You can customize caching settings before executing operations.
+
+[Refer to cache documentation for more details](/Cache/).
 
 ### 💡 Note:
 
