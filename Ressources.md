@@ -68,6 +68,8 @@ The GetItems operation provides the following resources (59):
 - RentalOffers.Listings.MerchantInfo
 ```
 
+---
+
 ### ⚡ SearchItems operation:
 
 The SearchItems operation provides the following resources (60):
@@ -76,6 +78,8 @@ The SearchItems operation provides the following resources (60):
 - Same as <GetItems> operation resources
 - SearchRefinements
 ```
+
+---
 
 ### ⚡ GetVariations operation:
 
@@ -88,6 +92,8 @@ The GetVariations operation provides the following resources (62):
 - VariationSummary.VariationDimension
 ```
 
+---
+
 ### ⚡ GetBrowseNodes operation:
 
 The GetBrowseNodes operation provides the following resources (2):
@@ -96,6 +102,8 @@ The GetBrowseNodes operation provides the following resources (2):
 - BrowseNodes.Ancestor
 - BrowseNodes.Children
 ```
+
+---
 
 ### 💡 Note:
 

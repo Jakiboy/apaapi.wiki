@@ -12,6 +12,8 @@ use Apaapi\includes\Provider;
 
 ```
 
+---
+
 ### ⚡ Data:
 
 The Apaapi Provider offers various methods to retrieve different types of static data.
