@@ -14,6 +14,8 @@ $builder = new Builder('_KEY_', '_SECRET_', '_TAG_', '_LOCALE_');
 
 ```
 
+---
+
 ### ⚡ Authorization:
 
 You can verify if your builder credentials are authorized by using the `isAuthorized()` method.
@@ -25,6 +27,8 @@ if ( $builder->isAuthorized() ) {
 }
 
 ```
+
+---
 
 ### ⚡ Search:
 
@@ -96,6 +100,8 @@ $data = $builder->order(['price' => 'asc'])->search('SONY Xperia 1', 5, 1, [
 
 ```
 
+---
+
 ### ⚡ Get:
 
 The **get** methods is designed to retrieve product(s) by specific IDs.
@@ -155,6 +161,8 @@ $data = $builder->order(['title' => 'asc'])->get([
 
 ```
 
+---
+
 ### ⚡ Variation:
 
 The **variation** methods are designed to get product variations.
@@ -187,6 +195,8 @@ The `searchVariation()` method retrieve variations using a variety of keywords.
 $data = $builder->searchVariation('Apple iPhone 13 Mini Silicone');
 
 ```
+
+---
 
 ### ⚡ Bestseller:
 
@@ -228,6 +238,8 @@ $data = $builder->searchBestseller('Amazon Fire TV', 5, 1, [
 
 ```
 
+---
+
 ### ⚡ Newest:
 
 The `getNewest()` method is designed to get the newest products.
@@ -245,6 +257,8 @@ $data = $builder->getNewest('Amazon Fire TV', 3, 1, [
 ]);
 
 ```
+
+---
 
 ### ⚡ Category:
 
@@ -275,6 +289,8 @@ The `getCategory()` method allows you to get a detailed product category[] using
 $data = $builder->searchCategory('B09G8XNW16');
 
 ```
+
+---
 
 ### ⚡ Node:
 
@@ -309,6 +325,8 @@ $data = $builder->searchNode('218193031', [
 ]);
 
 ```
+
+---
 
 ### ⚡ Convert:
 
@@ -366,6 +384,8 @@ $data = $builder->toRootId('B09G8XNW16');
 
 ```
 
+---
+
 ### ⚡ Cart:
 
 This section covers operations related to the Amazon cart.
@@ -388,6 +408,8 @@ $data = $builder->getCart([
 ]);
 
 ```
+
+---
 
 ### ⚡ Rating:
 
@@ -420,6 +442,8 @@ $data = $builder->searchRating('Sony Xperia Pro');
 
 ```
 
+---
+
 ### ⚡ Filters:
 
 This section covers the filters that can be applied when performing a **search** operations.  
@@ -450,6 +474,8 @@ The **get** operations only accept extra parameters.
 * `actor`: Actor name. (*string*)
 * `artist`: Artist name. (*string*)
 * `author`: Author name. (*string*)
+
+---
 
 ### ⚡ Geotargeting:
 
@@ -533,6 +559,8 @@ You can customize the behavior of the Geotargeting using the following methods b
 
 [Refer to cache documentation for more details](/Geotargeting/).
 
+---
+
 ### ⚡ Error handling:
 
 The Builder class provides methods to handle HTTP errors that may occur during API calls or HTTP client operations.  
@@ -562,6 +590,8 @@ if ( $builder->hasError() ) {
 
 ```
 
+---
+
 ### ⚡ Caching:
 
 In the `Builder` class, caching is enabled by default. This feature is designed to minimize the number of direct requests made by your application, which in turn enhances its performance and speed.
@@ -581,6 +611,8 @@ $data = $builder->noCache()->getOne('B09LPB9SQH');
 You can customize caching settings before executing operations.
 
 [Refer to cache documentation for more details](/Jakiboy/apaapi/wiki/Cache).
+
+---
 
 ### 💡 Note:
 
