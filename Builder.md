@@ -30,6 +30,20 @@ if ( $builder->isAuthorized() ) {
 
 ---
 
+### ⚡ Resources:
+
+You can define your custom resources, to fetch more details or improve response time by using the `setResources()` method.
+
+
+```php
+
+$builder->setResources(['ItemInfo.Title']);
+
+```
+[Refer to resources documentation for more details](/Jakiboy/apaapi/wiki/Resources).
+
+---
+
 ### ⚡ Search:
 
 The **search** methods allows you to search for products using a variety of keywords.

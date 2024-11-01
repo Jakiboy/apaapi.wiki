@@ -1,4 +1,4 @@
-# Ressources
+# Resources
 
 This document provides a comprehensive list of resources for each operation in the Amazon Product Advertising API V5.0.
 
