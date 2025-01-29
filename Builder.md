@@ -57,7 +57,7 @@ To search for a single product, use the `searchOne()` method.
 
 ```php
 
-$data = $builder->searchOne('Sony Xperia Pro-I');
+$data = $builder->searchOne('Sony Xperia 1 VI');
 
 ```
 
