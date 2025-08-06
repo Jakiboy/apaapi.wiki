@@ -4,7 +4,7 @@ This document provides a comprehensive list of resources for each operation in t
 
 ### ⚡ GetItems operation:
 
-The GetItems operation provides the following resources (59):
+The `GetItems` operation provides the following resources (66):
 
 ```
 - BrowseNodeInfo.BrowseNodes
@@ -52,6 +52,13 @@ The GetItems operation provides the following resources (59):
 - Offers.Summaries.HighestPrice
 - Offers.Summaries.LowestPrice
 - Offers.Summaries.OfferCount
+- OffersV2.Listings.Availability
+- OffersV2.Listings.Condition
+- OffersV2.Listings.IsBuyBoxWinner
+- OffersV2.Listings.LoyaltyPoints
+- OffersV2.Listings.MerchantInfo
+- OffersV2.Listings.Price
+- OffersV2.Listings.Type
 - ParentASIN
 - RentalOffers.Listings.Availability.MaxOrderQuantity
 - RentalOffers.Listings.Availability.Message
@@ -72,10 +79,10 @@ The GetItems operation provides the following resources (59):
 
 ### ⚡ SearchItems operation:
 
-The SearchItems operation provides the following resources (60):
+The `SearchItems` operation provides the following resources (61):
 
 ```
-- Same as <GetItems> operation resources
+- (Same as <GetItems> operation resources)
 - SearchRefinements
 ```
 
@@ -83,10 +90,10 @@ The SearchItems operation provides the following resources (60):
 
 ### ⚡ GetVariations operation:
 
-The GetVariations operation provides the following resources (62):
+The `GetVariations` operation provides the following resources (69):
 
 ```
-- Same as <GetItems> operation resources
+- (Same as <GetItems> operation resources)
 - VariationSummary.Price.HighestPrice
 - VariationSummary.Price.LowestPrice
 - VariationSummary.VariationDimension
@@ -96,7 +103,7 @@ The GetVariations operation provides the following resources (62):
 
 ### ⚡ GetBrowseNodes operation:
 
-The GetBrowseNodes operation provides the following resources (2):
+The `GetBrowseNodes` operation provides the following resources (2):
 
 ```
 - BrowseNodes.Ancestor
@@ -107,4 +114,4 @@ The GetBrowseNodes operation provides the following resources (2):
 
 ### 💡 Note:
 
-Each resource provides specific information about the product. For example, ItemInfo.Title provides the title of the product, CustomerReviews.Count provides the number of customer reviews, and so on.
+Each resource provides specific information about the product. For example, `ItemInfo`.Title provides the title of the product, `CustomerReviews.Count` provides the number of customer reviews, and so on.
